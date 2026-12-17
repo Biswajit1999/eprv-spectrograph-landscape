@@ -166,3 +166,9 @@ python scripts/render_evidence_page.py
 python scripts/profile_evidence_tables.py
 python scripts/render_table_profiles.py
 ```
+
+## Doppler information comparison note (2026-12-17)
+
+Bouchy, Pepe & Queloz (2001), *Fundamental photon noise limit to radial velocity measurements*, A&A 374, 733–739, [DOI](https://doi.org/10.1051/0004-6361:20010730), provides the photon-limited information baseline. For the existing controlled line-width/resolution experiment, compare the numerical likelihood curvature with the spectral-derivative information at fixed total detected photons, then separately at fixed exposure and throughput. Distinguish the detector sampling convention from resolving power; convolving a fixed-flux spectrum must not create photons. Correlated extraction noise, calibration drifts, and stellar variability are outside the ideal information bound. This is an interpretation and next-test note, not a new performance ranking.
+
+Source records screened 2026-12-17; AI-assisted annotation; no new numerical result.
